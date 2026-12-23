@@ -1,0 +1,18 @@
+{
+  "ESP-U1": {
+    "x_mm": 102,
+    "y_mm": -83.5,
+    "rotation_deg": 90,
+    "reason": "NextPCB RF16710900 part-library orientation is 90 degrees from KiCad. ESP32 module body centre is 3.77 mm above legacy footprint datum. Datasheet pad 1 is 7.49 mm from body top: 78.24 - 7.49 + 25.5/2 = 83.5 mm.",
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+    "verified_in_nextpcb": false
+  },
+  "USB-J1": {
+    "x_mm": 100,
+    "y_mm": -137.449141,
+    "rotation_deg": 0,
+    "reason": "XKB body centre is 1.319097 mm below the retained legacy footprint datum, from the 7.3 mm body outline.",
+    "source": "https://pcbparts.dev/mcp/datasheet/C319148",
+    "verified_in_nextpcb": false
+  }
+}

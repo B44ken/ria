@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-04",
+  "canonical_schematic": "/Users/brad/git/ria/pcb/ria.kicad_sch",
+  "paper": "A3",
+  "schematic_pages": 1,
+  "physical_components": 100,
+  "erc_violations": 0,
+  "erc_rules_severities_and_exclusions_unchanged": true,
+  "existing_gpio_assignments_preserved": true,
+  "surviving_component_fields_and_symbol_pin_uuids_preserved": true,
+  "symbol_pin_numbers_names_and_electrical_types_preserved": true,
+  "only_expected_netlist_deltas": true,
+  "removed_components": [
+    "ESP-SW1",
+    "ESP-SW2",
+    "ESP-R2"
+  ],
+  "removed_signal_nets": [
+    "ESP_BOOT",
+    "IMU_INT"
+  ],
+  "newly_unconnected_pins": {
+    "ESP-U1": [
+      "20 (GPIO12)",
+      "27 (GPIO0; internal pull-up)"
+    ],
+    "IMU-U1": [
+      "2 (RESV)",
+      "3 (RESV)",
+      "4 (INT1)"
+    ]
+  },
+  "retained_reset_network": {
+    "ESP-R1": "10kR",
+    "ESP-C3": "1uF"
+  },
+  "imu_interface": "polled I2C; address 0x69; AP_AD0/AP_CS/VDD/VDDIO high, GND/RESV7/unused FSYNC9 grounded",
+  "firmware_validation": "No hardware IMU driver found in this repository; sensor polling is the intended interface, not a tested firmware change.",
+  "saved_with_native_ipc_SaveDocument": true,
+  "pcb_changed": false,
+  "pcb_synchronization_pending": true,
+  "manufacturing_outputs_updated": false,
+  "integration_check": "/tmp/ria-pinout-cleanup/verify.py",
+  "sources_sha256": {
+    "pcb/ria.kicad_sch": "3bd3bcd1d22264cc5dbbae667d0c692a45308e875d045f150418f6e4a0a09244",
+    "pcb/ria.kicad_sym": "f8b8884515b89c93ec302b921777500b15cc41dd8ec278bee9e68957f327d0e2",
+    "pcb/ria.kicad_pro": "2ddf0c15254ee80b3a1930f1c22bb85f8b3b9850fcb5499e26f1785eef1df785",
+    "pcb/ria.kicad_pcb": "ed06f5d2be957c62786474b2b7b53ac2ba165d40301d53c92b283ed37f1cd2e0"
+  },
+  "references": [
+    "https://invensense.tdk.com/wp-content/uploads/2022/12/DS-000347-ICM-42688-P-v1.7.pdf",
+    "https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html",
+    "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html",
+    "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-guides/usb-serial-jtag-console.html"
+  ]
+}

@@ -32,6 +32,11 @@ cd models
 python3 main.py
 ```
 
+The robot export includes the populated PCB, battery and sensorless motor/servo harness.
+It needs `kicad-cli` on `PATH`; the current board uses Backplane KiCad 10.99.
+Open `viewer/` to inspect the assembly and hide the shell, tray or battery to see the wiring.
+The cable routes show the static assembly; joint travel and physical cable retention still need checking.
+
 # pcb
 the pcb is the most expensive part of the design, at roughly $100 (from jlcpcb assembly). i built it in backplane. the kicad project is at `pcb/ria.kicad_pro`
 

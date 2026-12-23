@@ -49,13 +49,14 @@ class HeadFit(unittest.TestCase):
                 self.assertTrue(bottom.isInside(cq.Vector(x+1.9, y, self.board_z-3)))
 
     def test_continuous_insertion(self):
-        # sweeping bounding boxes is conservative: even the empty space between pins clears.
+        # Lower the populated PCB onto its M3 posts before installing the battery tray.
+        # Swept boxes conservatively include the empty space between connector pins.
         moving = [self.parts['control_pcb']]
         moving += [shape for name, shape in self.parts.items() if name not in
                    ('head_top', 'head_bottom', 'head_tray', 'control_pcb', 'battery_lead_0', 'battery_lead_1')]
         for shape in moving:
             b = shape.BoundingBox()
-            swept = cq.Solid.makeBox(b.xlen, b.ylen+75, b.zlen, cq.Vector(b.xmin, b.ymin, b.zmin))
+            swept = cq.Solid.makeBox(b.xlen, b.ylen, b.zlen+75, cq.Vector(b.xmin, b.ymin, b.zmin))
             self.assertLess(swept.intersect(self.parts['head_bottom']).Volume(), 1e-5)
 
     def test_fasteners_clear_each_other(self):

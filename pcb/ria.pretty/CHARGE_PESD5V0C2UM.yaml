@@ -1,0 +1,33 @@
+CHARGE_PESD5V0C2UM:
+  library: ria
+  custom_name_format: CHARGE_PESD5V0C2UM
+  size_source:
+    url: https://assets.nexperia.com/documents/data-sheet/PESD5V0C2UM.pdf
+    page: 8
+  device_type: DFN
+  manufacturer: Nexperia
+  part_number: PESD5V0C2UM
+  ipc_class: qfn
+  body_size_x: 1.00
+  body_size_y: 0.60
+  body_pcb_gap: 0.00 .. 0.03
+  overall_height: 0.44 .. 0.50
+  num_pins_x: 0
+  num_pins_y: 2
+  deleted_pins: [4]
+  pin_count: 3
+  pitch: 0.35
+  lead_shape: square
+  lead_width: 0.10 .. 0.20
+  lead_len: 0.20 .. 0.30
+  lead_height: 0.10
+  pad_overrides:
+    1:
+      at: [-0.35, -0.175]
+      size: [0.4, 0.2]
+    2:
+      at: [-0.35, 0.175]
+      size: [0.4, 0.2]
+    3:
+      at: [0.35, 0]
+      size: [0.4, 0.55]

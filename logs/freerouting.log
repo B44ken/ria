@@ -11,3 +11,36 @@
 2026-11-03 04:01:40.732 [main] WARN  Non-ansi character 'Ω' found at position 6936 just after 'ESP-R4'.
 2026-11-03 04:01:40.732 [main] WARN  Non-ansi character 'Ω' found at position 7028 just after 'ENC-RD0'.
 2026-11-03 04:01:40.732 [main] WARN  Non-ansi character 'Ω' found at position 7085 just after 'ENC-RC0'.
+2026-11-07 07:07:43.927 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-11-07 07:11:04.232 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-11-07 07:11:04.251 [main] INFO  Settings were loaded from freerouting.json
+2026-11-07 07:11:05.265 [main] INFO  Opening '/Users/brad/.codex/tmp/ria-rev1/ria-60x65-power-reserved.dsn'...
+2026-11-07 07:11:05.711 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.5.0
+2026-11-07 07:11:07.745 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:07.745 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:07.749 [main] WARN  PolygonShape.DivisionPoint: projection not found
+2026-11-07 07:11:08.050 [main] WARN  PolygonShape.DivisionPoint: projection not found
+2026-11-07 07:11:08.103 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.104 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.104 [main] WARN  PolygonShape.DivisionPoint: projection not found
+2026-11-07 07:11:08.105 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.105 [main] WARN  PolygonShape.DivisionPoint: projection not found
+2026-11-07 07:11:08.106 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.106 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.106 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.107 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.107 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.107 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:08.108 [main] WARN  PolygonShape.DivisionPoint: projection not found
+2026-11-07 07:11:09.283 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.283 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.284 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.284 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.284 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.284 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.285 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.285 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.285 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.286 [main] WARN  PolygonShape.DivisionPoint: projection not found
+2026-11-07 07:11:09.293 [main] WARN  Polygon.winding_number_after_closing: winding number != 0 expected
+2026-11-07 07:11:09.294 [main] WARN  PolygonShape.DivisionPoint: projection not found

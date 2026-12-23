@@ -1,0 +1,58 @@
+{
+  "inputs": {
+    "center_mm": 100.0,
+    "pitch_mm": 3.0,
+    "small_pulley_teeth": 16,
+    "large_pulley_teeth": 48,
+    "listed_belt_pitch_length_assumed_mm": 300.0
+  },
+  "ideal_path_length_mm": 298.3390135533577,
+  "ideal_path_tooth_count": 99.44633785111922,
+  "listed_belt_teeth_if_pitch_length": 100.0,
+  "listed_length_minus_ideal_path_mm": 1.6609864466423119,
+  "center_for_listed_length_no_tension_allowance_mm": 100.84027632267549,
+  "center_increase_no_tension_allowance_mm": 0.8402763226754928,
+  "center_sensitivity_mm_per_mm": 1.9765177452163747,
+  "nearby_center_examples": [
+    {
+      "center_mm": 99.9,
+      "ideal_length_mm": 298.1413641433941
+    },
+    {
+      "center_mm": 100.0,
+      "ideal_length_mm": 298.3390135533577
+    },
+    {
+      "center_mm": 100.1,
+      "ideal_length_mm": 298.5366676876754
+    },
+    {
+      "center_mm": 100.84027632267549,
+      "ideal_length_mm": 299.99999999999994
+    }
+  ],
+  "bounds": "Nominal smooth pitch-circle geometry only. Assumes README300mm means pitch length. No belt tolerances, stiffness, preload, tooth seating, FDM accuracy, bearing deflection or actual fit/load validation; solved center is not a final design dimension.",
+  "source_sha256": {
+    "readme.md": "a5ba585f61088d7d5c868b2b820e6d8fe1f157430f2250e9bd09913155e285d2",
+    "models/config.py": "7d6f8b536f08795161dcf95a4a9e93897c8dce4b96778f9fda5bf87d8e3dab6e",
+    "models/transmission.py": "15251fd3c9f915ae049e7add7f67869b8b2401ac4cd4e2fb171714835a7fa813",
+    "models/upperleg.py": "592fef76f299126962be184954b72ad2f0d947d98fdfd9e88fc7c458110ccd48",
+    "models/planetary.py": "c13f0d52ce3486d13348a13f419e788b40567dcb45f917de54f9791453fcc315",
+    "models/util/belt.py": "1e59d8d1c9f73b6589a4ae2dc0c33d1b99a774784cc8787789a9203e3d2f8cc5"
+  },
+  "checked_utc": "2026-11-09T11:21:06.631875+00:00",
+  "convex_hull_crosscheck": [
+    {
+      "quadrant_segments": 64,
+      "perimeter_mm": 298.33648988149776
+    },
+    {
+      "quadrant_segments": 256,
+      "perimeter_mm": 298.33885560179374
+    },
+    {
+      "quadrant_segments": 4096,
+      "perimeter_mm": 298.33901293631334
+    }
+  ]
+}

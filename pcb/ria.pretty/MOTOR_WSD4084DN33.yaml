@@ -1,0 +1,58 @@
+MOTOR_WSD4084DN33:
+  library: ria
+  custom_name_format: MOTOR_WSD4084DN33
+  size_source:
+    url: https://www.winsok.net/upload/202411/WSD4084DN33.pdf
+    page: 5
+  device_type: DFN
+  manufacturer: Winsok
+  part_number: WSD4084DN33
+  ipc_class: qfn
+  body_size_x: 3.00 .. 3.10 .. 3.20
+  body_size_y: 3.15 .. 3.30 .. 3.45
+  body_pcb_gap: 0.00 .. 0.03
+  overall_height: 0.60 .. 0.75 .. 0.90
+  num_pins_x: 0
+  num_pins_y: 5
+  pin_count: 8
+  pitch: 0.65
+  lead_shape: square
+  lead_width: 0.20 .. 0.30 .. 0.40
+  lead_len: 0.30 .. 0.40 .. 0.50
+  lead_height: 0.15 .. 0.20 .. 0.25
+  # Eight perimeter terminals and two independent drain tabs. The stock
+  # NoLead generator's pad overrides also number the tab lands 8 and 6.
+  # Coordinates are the component top view; pin 1 is lower left.
+  pad_overrides:
+    1:
+      at: [-0.975, 1.58]
+      size: [0.40, 0.65]
+    2:
+      at: [-0.325, 1.58]
+      size: [0.40, 0.65]
+    3:
+      at: [0.325, 1.58]
+      size: [0.40, 0.65]
+    4:
+      at: [0.975, 1.58]
+      size: [0.40, 0.65]
+    5:
+      at: [0.975, -1.58]
+      size: [0.40, 0.60]
+    6:
+      at: [0.325, -1.58]
+      size: [0.40, 0.60]
+    7:
+      at: [-0.325, -1.58]
+      size: [0.40, 0.60]
+    8:
+      at: [-0.975, -1.58]
+      size: [0.40, 0.60]
+    9:
+      at: [-0.725, -0.30]
+      size: [1.20, 2.00]
+      override_number: '8'
+    10:
+      at: [0.725, -0.30]
+      size: [1.20, 2.00]
+      override_number: '6'

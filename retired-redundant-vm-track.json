@@ -1,0 +1,24 @@
+{
+  "id": {
+    "value": "b659a15c-cd4c-4e26-ace1-71f69d10e895"
+  },
+  "start": {
+    "xNm": "117037500",
+    "yNm": "89250000"
+  },
+  "end": {
+    "xNm": "113700000",
+    "yNm": "92587500"
+  },
+  "width": {
+    "valueNm": "250000"
+  },
+  "locked": "LS_UNLOCKED",
+  "layer": "BL_In2_Cu",
+  "net": {
+    "name": "MOTOR_VBAT"
+  },
+  "parent": {
+    "value": "be4de948-86e3-45b2-ab1e-eee697f90b01"
+  }
+}

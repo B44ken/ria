@@ -3,6 +3,10 @@ import trimesh
 import numpy as np
 from pathlib import Path
 import json
+import pcb
+import wiring
+from config import config
+from trimesh.transformations import rotation_matrix, translation_matrix
 from util.frames import right, left, knee_origin, wheel_origin
 
 Path('../build/stl').mkdir(parents=True, exist_ok=True)
@@ -53,8 +57,24 @@ for side, nodes in leg_nodes.items():
                'wheel': f'{side}/upper_leg/lower_leg/wheel'}
     nodes.update({name: (parents[link], origins[link]) for name, link in cad_links.items()})
 for name, m, _ in meshes(head.head(), head.meshes):
+    if name not in ('head_top', 'head_bottom', 'head_tray', 'control_pcb',
+                     'battery_lead_0', 'battery_lead_1', 'tattu_lipo_0'):
+        continue
     scene.add_geometry(m, geom_name=name, node_name=name, parent_node_name='head')
+pcb_transform = translation_matrix((*config.electronics.pcb_offset,
+                                    head.floor_z + config.electronics.pcb_z)) \
+    @ rotation_matrix(np.radians(config.electronics.pcb_angle), (0, 0, 1))
+for name, mesh in pcb.visual_meshes():
+    scene.add_geometry(mesh.apply_transform(pcb_transform), geom_name=name,
+                       node_name=name, parent_node_name='head')
+for name, mesh in wiring.meshes():
+    scene.add_geometry(mesh, geom_name=name, node_name=name, parent_node_name='head')
+scene.metadata['wiring'] = {name: {key: value.tolist() if isinstance(value, np.ndarray) else value
+                                  for key, value in route.items()}
+                            for name, route in wiring.routes().items()}
 for name, m, group in meshes(leg, upperleg.meshes):
+    if group == 'as5600' or name in ('magnet_knee', 'magnet_ankle'):
+        continue
     m.apply_translation(-leg_nodes['right_leg'][name][1]).export(f'../build/stl/{name}.stl')
     m.export(f'../build/stl/{name}.glb')
     for side in ('right_leg', 'left_leg'):

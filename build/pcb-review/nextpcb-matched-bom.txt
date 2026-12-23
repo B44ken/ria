@@ -1,0 +1,803 @@
+Window: "Rev0 PCBA Prototype | No To…acture and Assembly Service", App: Google Chrome.
+0 standard window Rev0 PCBA Prototype | No Touch PCB Manufacture and Assembly Service - Google Chrome, URL: nextpcb.com/rev0-pcba, Secondary Actions: Raise
+	1 container Rev0 PCBA Prototype | No Touch PCB Manufacture and Assembly Service - Google Chrome, URL: nextpcb.com/rev0-pcba
+		2 container
+			3 toolbar
+				4 button Back
+				5 button Reload
+				6 container
+					7 pop up button View site information
+					8 text field (settable) Address and search bar, Value: https://www.nextpcb.com/rev0-pcba, Placeholder: Ask Google or type a URL
+					9 button Zoom: 150%
+					10 button Bookmark this tab
+				11 container
+					12 pop up button ChatGPT
+Has access to this site
+					13 pop up button Extensions
+				14 button b
+				15 pop up button Chrome
+			16 container
+				17 scroll area
+					18 HTML content Rev0 PCBA Prototype | No Touch PCB Manufacture and Assembly Service, URL: nextpcb.com/rev0-pcba
+						19 container
+							20 link NextPCB, Value: nextpcb.com/
+							21 container
+								22 link 2, Value: nextpcb.com/member/finance/coupon
+								23 link nextpcb.com/order/cart/type/1
+								24 link nextpcb.com/member/myMessage/index
+								25 link nextpcb.com/helpcenter
+							26 content list
+								27 link Home, Value: nextpcb.com/
+								28 link PCB Quote, Value: nextpcb.com/pcb-quote
+								29 link PCB Assembly, Value: nextpcb.com/pcb-assembly-services
+								30 link Components Sourcing, Value: hqonline.com/
+								31 link Cable Assembly, Value: nextpcb.com/cable-assembly-services
+								32 link Gerber Viewer | DFM, Value: nextpcb.com/free-online-gerber-viewer.html
+								33 link Capabilities & Services, Value: nextpcb.com/pcb-product
+								34 text Tools & Resources
+								35 link About Us, Value: nextpcb.com/about-nextpcb
+							36 text Gerber File:
+							37 link ria-gerbers.zip, Value: nextpcb.com/uploads/pcbfile/202611/04/ria-gerbers.zip
+							38 link Edit
+								39 text Edit
+							40 text BOM File:
+							41 link nextpcb-rev0-bom.csv, Value: nextpcb.com/uploads/pcbabomfile/202611/04/nextpcb-rev0-bom.csv
+							42 link Edit
+								43 text Edit
+							44 text Centroid File:
+							45 link nextpcb-rev0-centroid.csv, Value: nextpcb.com/uploads/attach/202611/04/nextpcb-rev0-centroid.csv
+							46 link Edit
+								47 text Edit
+							48 content list
+								49 text Upload Gerber
+								50 text 
+								51 text DFM Check
+								52 text 
+								53 text Bill of Materials
+								54 text 
+								55 text DFA Check
+								56 text 
+								57 text Quote & Order
+								58 text 
+							59 content list
+								60 container
+									61 text BOM Review 
+									62 text 
+								63 container
+									64 text All ( 30 )
+								65 container
+									66 text Matched ( 30 )
+								67 container
+									68 text Unmatched ( 0 )
+							69 container
+								70 table
+									71 row
+										72 column header
+											73 text Designator
+										74 column header
+											75 text Quantity
+										76 column header
+											77 text Manufacturer Part Number
+										78 column header
+											79 text Manufacturer
+										80 column header
+											81 text Matched Part Details
+										82 column header
+											83 container
+												84 text Total Qty  ?
+										85 column header
+											86 text Total Cost
+										87 column header
+											88 text Populate
+								89 table
+									90 row
+										91 cell
+											92 text ENC-RC0,ENC-RD0
+										93 cell
+											94 text 2
+										95 cell
+											96 text 0603WAF4701T5E
+										97 cell
+											98 text Uniohm
+										99 cell
+											100 container
+												101 text 0603WAF4701T5E 贴片电阻 0603 4.7KΩ ±1% 1/10W ±100ppm/℃
+										102 cell
+											103 text 100
+										104 cell
+											105 text $0.25100
+										106 cell
+											107 container
+												108 checkbox 1
+									109 row
+										110 cell
+											111 text ESP-C1
+										112 cell
+											113 text 1
+										114 cell
+											115 text CL21A106KAYNNNE
+										116 cell
+											117 text Samsung
+										118 cell
+											119 container
+												120 text CL21A106KAYNNNE 贴片电容（MLCC） 0805 10µF ±10% 25V X5R
+										121 cell
+											122 text 35
+										123 cell
+											124 text $0.98420
+										125 cell
+											126 container
+												127 checkbox 1
+									128 row
+										129 cell
+											130 text ESP-C3,MOTOR1-C2,MOTOR2-C2,MOTOR3-C2,MOTOR4-C2
+										131 cell
+											132 text 5
+										133 cell
+											134 text CL21B105KBFNNNE
+										135 cell
+											136 text Samsung
+										137 cell
+											138 container
+												139 text CL21B105KBFNNNE 贴片电容（MLCC） 0805 1µF ±10% 50V X7R
+										140 cell
+											141 text 55
+										142 cell
+											143 text $1.51525
+										144 cell
+											145 container
+												146 checkbox 1
+									147 row
+										148 cell
+											149 text ESP-R1,ESP-R2,MOTOR-R1,MOTOR-R2,SENSE-R1
+										150 cell
+											151 text 5
+										152 cell
+											153 text 0603WAF1002T5E
+										154 cell
+											155 text Uniohm
+										156 cell
+											157 container
+												158 text 0603WAF1002T5E 贴片电阻 0603 10KΩ ±1% 100mW ±100ppm/℃
+										159 cell
+											160 text 100
+										161 cell
+											162 text $0.18400
+										163 cell
+											164 container
+												165 checkbox 1
+									166 row
+										167 cell
+											168 text ESP-R3,ESP-R4
+										169 cell
+											170 text 2
+										171 cell
+											172 text 0603WAF220JT5E
+										173 cell
+											174 text Uniohm
+										175 cell
+											176 container
+												177 text 0603WAF220JT5E 贴片电阻 0603 22Ω ±1% 1/10W ±100ppm/℃
+										178 cell
+											179 text 100
+										180 cell
+											181 text $0.16200
+										182 cell
+											183 container
+												184 checkbox 1
+									185 row
+										186 cell
+											187 text ESP-SW1,ESP-SW2
+										188 cell
+											189 text 2
+										190 cell
+											191 text TS-1088-AR02016
+										192 cell
+											193 text XUNPU
+										194 cell
+											195 container
+												196 text TS-1088-AR02016 轻触开关 4*3*2mm 立贴
+										197 cell
+											198 text 15
+										199 cell
+											200 text $0.72015
+										201 cell
+											202 container
+												203 checkbox 1
+									204 row
+										205 cell
+											206 text ESP-U1
+										207 cell
+											208 text 1
+										209 cell
+											210 text ESP32-S3-WROOM-1-N4
+										211 cell
+											212 text ESPRESSIF(乐鑫)
+										213 cell
+											214 container
+												215 text ESP32-S3-WROOM-1-N4 SMD MODULE, ESP32-S3, 4 MB SPI F
+										216 cell
+											217 text 6
+										218 cell
+											219 text $26.59866
+										220 cell
+											221 container
+												222 checkbox 1
+									223 row
+										224 cell
+											225 text IMU-C1,IMU-C2,MOTOR1-C3,MOTOR1-C7,MOTOR2-C3,MOTOR2-C7,MOTOR3-C3,MOTOR3-C7,MOTOR4-C3,MOTOR4-C7,POWER-C3,SERVO-C8
+										226 cell
+											227 text 12
+										228 cell
+											229 text CC0603KRX7R9BB104
+										230 cell
+											231 text Yageo
+										232 cell
+											233 container
+												234 text CC0603KRX7R9BB104 贴片电容（MLCC） 0603 100nF ±10% 50V X7R
+										235 cell
+											236 text 90
+										237 cell
+											238 text $0.59490
+										239 cell
+											240 container
+												241 checkbox 1
+									242 row
+										243 cell
+											244 text IMU-U1
+										245 cell
+											246 text 1
+										247 cell
+											248 text ICM-42688-P
+										249 cell
+											250 text TDK InvenSense(应美盛)
+										251 cell
+											252 container
+												253 text ICM-42688-P LGA-14(2.5x3) Attitude Sensor/Gyroscope ROHS
+										254 cell
+											255 text 5
+										256 cell
+											257 text $101.44730
+										258 cell
+											259 container
+												260 checkbox 1
+									261 row
+										262 cell 0-8
+											263 container
+												264 content list
+													265 Unlabeled image /wKgZO2qhExaAcCDcAABnND5BnwM010.png!64!64
+													266 Unlabeled image /wKgZO2qhExaAAGCRAABqPHEs3z0814.png!64!64
+													267 Unlabeled image /wKgZO2qhHcSAai-nAA9S_nVGUmw921.png!64!64
+													268 Unlabeled image /wKgZO2qhHb-AJl9YAA9_EBtzjcQ481.png!64!64
+												269 text Images are for reference only
+											270 heading ICM-42688-P, Value: 1
+												271 text ICM-42688-P
+											272 content list
+												273 container
+													274 text Mfr Part # ICM-42688-P
+												275 container
+													276 text Manufacturer HXY
+												277 container
+													278 text HQ Part # ST36098448
+												279 container
+													280 text Package LGA-14(2.5x3)
+												281 container
+													282 text Lead Time Ship immediately
+												283 heading Description Gyroscopes, Value: 2
+													284 text Description Gyroscopes
+												285 container
+													286 text Customer # -
+												287 container
+													288 text Datasheet
+													289 link Datasheet, Value: file1.huaqiu.com/web3/M00/4F/E3/wKgZPGm86BOAHQiZABDJ0u5EJuk730.pdf
+									290 row
+										291 cell
+											292 text MOTOR-J1,MOTOR-J2,SERVO-J1,SERVO-J2
+										293 cell
+											294 text 4
+										295 cell
+											296 text PZ254V-11-03P
+										297 cell
+											298 text XFCN
+										299 cell
+											300 container
+												301 text PZ254V-11-03P 排针 1x3P 间距:2.54mm 方针 直插
+										302 cell
+											303 text 40
+										304 cell
+											305 text $0.59080
+										306 cell
+											307 container
+												308 checkbox 1
+									309 row
+										310 cell
+											311 text MOTOR1-C5,MOTOR2-C5,MOTOR3-C5,MOTOR4-C5,POWER-C1,POWER-C4,POWER-C5,SERVO-C1,SERVO-C2,SERVO-C5,SERVO-C6,SERVO-C7
+										312 cell
+											313 text 12
+										314 cell
+											315 text CL31A226KAHNNNE
+										316 cell
+											317 text Samsung
+										318 cell
+											319 container
+												320 text CL31A226KAHNNNE 贴片电容（MLCC） 1206 22μF ±10% 25V X5R
+										321 cell
+											322 text 65
+										323 cell
+											324 text $11.90995
+										325 cell
+											326 container
+												327 checkbox 1
+									328 row
+										329 cell
+											330 text MOTOR1-C6,MOTOR2-C6,MOTOR3-C6,MOTOR4-C6
+										331 cell
+											332 text 4
+										333 cell
+											334 text CL21B475KPFNNNE
+										335 cell
+											336 text Samsung
+										337 cell
+											338 container
+												339 text CL21B475KPFNNNE 贴片电容（MLCC） 0805 4.7μF ±10% 10V X7R
+										340 cell
+											341 text 45
+										342 cell
+											343 text $1.57005
+										344 cell
+											345 container
+												346 checkbox 1
+									347 row
+										348 cell
+											349 text MOTOR1-RI1,MOTOR1-RI2,MOTOR1-RI3,MOTOR1-RI4,MOTOR2-RI1,MOTOR2-RI2,MOTOR2-RI3,MOTOR2-RI4,MOTOR3-RI1,MOTOR3-RI2,MOTOR3-RI3,MOTOR3-RI4,MOTOR4-RI1,MOTOR4-RI2,MOTOR4-RI3,MOTOR4-RI4
+										350 cell
+											351 text 16
+										352 cell
+											353 text 0603WAF1201T5E
+										354 cell
+											355 text Uniohm
+										356 cell
+											357 container
+												358 text 0603WAF1201T5E 贴片电阻 0603 1.2KΩ ±1% 1/10W ±100ppm/℃
+										359 cell
+											360 text 110
+										361 cell
+											362 text $0.33660
+										363 cell
+											364 container
+												365 checkbox 1
+									366 row
+										367 cell
+											368 text MOTOR1-U1,MOTOR2-U1,MOTOR3-U1,MOTOR4-U1
+										369 cell
+											370 text 4
+										371 cell
+											372 text MP6540HGU-Z
+										373 cell
+											374 text MPS(芯源)
+										375 cell
+											376 text MP6540HGU-Z
+										377 cell
+											378 text 20
+										379 cell
+											380 text $142.76500
+										381 cell
+											382 container
+												383 checkbox 1
+									384 row
+										385 cell
+											386 text POWER-C6,POWER-C8,SERVO-C10,SERVO-C11
+										387 cell
+											388 text 4
+										389 cell
+											390 text 0603B103K500NT
+										391 cell
+											392 text FH
+										393 cell
+											394 container
+												395 text 0603B103K500NT 贴片电容（MLCC） 0603 10nF ±10% 50V X7R
+										396 cell
+											397 text 50
+										398 cell
+											399 text $0.47100
+										400 cell
+											401 container
+												402 checkbox 1
+									403 row
+										404 cell
+											405 text POWER-C7,SERVO-C9
+										406 cell
+											407 text 2
+										408 cell
+											409 text CL10C331JB8NNNC
+										410 cell
+											411 text Samsung
+										412 cell
+											413 container
+												414 text CL10C331JB8NNNC 贴片电容（MLCC） 0603 330pF ±5% 50V C0G(NP0)
+										415 cell
+											416 text 50
+										417 cell
+											418 text $0.86200
+										419 cell
+											420 container
+												421 checkbox 1
+									422 row
+										423 cell
+											424 text POWER-D1,POWER-D2,POWER-D3,SERVO-D1
+										425 cell
+											426 text 4
+										427 cell
+											428 text SS34
+										429 cell
+											430 text MDD
+										431 cell
+											432 container
+												433 text SS34 Schottky Diode 40V 3A SMA(DO-214AC)
+										434 cell
+											435 text 35
+										436 cell
+											437 text $1.12070
+										438 cell
+											439 container
+												440 checkbox 1
+									441 row
+										442 cell
+											443 text POWER-J1
+										444 cell
+											445 text 1
+										446 cell
+											447 text XT60PB-M.G.Y
+										448 cell
+											449 text Amass
+										450 cell
+											451 container
+												452 text XT60PB-M.G.Y XT60PB 20A双芯PCB直插公金黄
+										453 cell
+											454 text 8
+										455 cell
+											456 text $2.22208
+										457 cell
+											458 container
+												459 checkbox 1
+									460 row
+										461 cell
+											462 text POWER-L1,SERVO-L1
+										463 cell
+											464 text 2
+										465 cell
+											466 text VLS6045EX-6R8M
+										467 cell
+											468 text TDK
+										469 cell
+											470 container
+												471 text VLS6045EX-6R8M 功率电感 6.8µH ±20% 6045 4.50mm 6.00 x 6.00mm 36mΩ 3.6A
+										472 cell
+											473 text 13
+										474 cell
+											475 text $1.74616
+										476 cell
+											477 container
+												478 checkbox 1
+									479 row
+										480 cell
+											481 text POWER-R1
+										482 cell
+											483 text 1
+										484 cell
+											485 text 0603WAF7502T5E
+										486 cell
+											487 text Uniohm
+										488 cell
+											489 container
+												490 text 0603WAF7502T5E 贴片电阻 0603 75KΩ ±1% 1/10W ±100ppm/℃
+										491 cell
+											492 text 100
+										493 cell
+											494 text $0.20300
+										495 cell
+											496 container
+												497 checkbox 1
+									498 row
+										499 cell
+											500 text POWER-R2
+										501 cell
+											502 text 1
+										503 cell
+											504 text 0603WAF2402T5E
+										505 cell
+											506 text Uniohm
+										507 cell
+											508 container
+												509 text 0603WAF2402T5E 贴片电阻 0603 24KΩ ±1% 1/10W ±100ppm/℃
+										510 cell
+											511 text 100
+										512 cell
+											513 text $0.22700
+										514 cell
+											515 container
+												516 checkbox 1
+									517 row
+										518 cell
+											519 text POWER-R3
+										520 cell
+											521 text 1
+										522 cell
+											523 text 0603WAF6801T5E
+										524 cell
+											525 text Uniohm
+										526 cell
+											527 container
+												528 text 0603WAF6801T5E 贴片电阻 0603 6.8KΩ ±1% 1/10W ±100ppm/℃
+										529 cell
+											530 text 100
+										531 cell
+											532 text $0.22400
+										533 cell
+											534 container
+												535 checkbox 1
+									536 row
+										537 cell
+											538 text POWER-U1,SERVO-U1
+										539 cell
+											540 text 2
+										541 cell
+											542 text TPS54331DR
+										543 cell
+											544 text TI
+										545 cell
+											546 container
+												547 text TPS54331DR 具有 Eco-mode 的 3.5V 至 28V 输入、3A、570kHz 降压转换器
+										548 cell
+											549 text 13
+										550 cell
+											551 text $3.80094
+										552 cell
+											553 container
+												554 checkbox 1
+									555 row
+										556 cell
+											557 text SENSE-R2
+										558 cell
+											559 text 1
+										560 cell
+											561 text 0603WAF1501T5E
+										562 cell
+											563 text Uniohm
+										564 cell
+											565 container
+												566 text 0603WAF1501T5E 贴片电阻 0603 1.5KΩ ±1% 1/10W ±100ppm/℃
+										567 cell
+											568 text 100
+										569 cell
+											570 text $0.18700
+										571 cell
+											572 container
+												573 checkbox 1
+									574 row
+										575 cell
+											576 text SERVO-R1
+										577 cell
+											578 text 1
+										579 cell
+											580 text 0603WAF1603T5E
+										581 cell
+											582 text Uniohm
+										583 cell
+											584 container
+												585 text 0603WAF1603T5E 贴片电阻 0603 160KΩ ±1% 1/10W ±100ppm/℃
+										586 cell
+											587 text 100
+										588 cell
+											589 text $0.21000
+										590 cell
+											591 container
+												592 checkbox 1
+									593 row
+										594 cell
+											595 text SERVO-R2
+										596 cell
+											597 text 1
+										598 cell
+											599 text 0603WAF3002T5E
+										600 cell
+											601 text Uniohm
+										602 cell
+											603 container
+												604 text 0603WAF3002T5E 贴片电阻 0603 30KΩ ±1% 1/10W ±100ppm/℃
+										605 cell
+											606 text 100
+										607 cell
+											608 text $0.42100
+										609 cell
+											610 container
+												611 checkbox 1
+									612 row
+										613 cell
+											614 text SERVO-R3
+										615 cell
+											616 text 1
+										617 cell
+											618 text 0603WAF1202T5E
+										619 cell
+											620 text Uniohm
+										621 cell
+											622 container
+												623 text 0603WAF1202T5E 贴片电阻 0603 12KΩ ±1% 1/10W ±100ppm/℃
+										624 cell
+											625 text 100
+										626 cell
+											627 text $0.29800
+										628 cell
+											629 container
+												630 checkbox 1
+									631 row
+										632 cell
+											633 text USB-J1
+										634 cell
+											635 text 1
+										636 cell
+											637 text U262-161N-4BVC11
+										638 cell
+											639 text XKB
+										640 cell
+											641 container
+												642 text U262-161N-4BVC11 USB连接器 Type-C 16P 卧贴 端口数:1 额定电流:3A 额定电压:20V 工作温度:-40℃~+85℃
+										643 cell
+											644 text 8
+										645 cell
+											646 text $1.88920
+										647 cell
+											648 container
+												649 checkbox 1
+									650 row
+										651 cell
+											652 text USB-RCC1,USB-RCC2
+										653 cell
+											654 text 2
+										655 cell
+											656 text 0603WAF5101T5E
+										657 cell
+											658 text Uniohm
+										659 cell
+											660 container
+												661 text 0603WAF5101T5E 贴片电阻 0603 5.1KΩ ±1% 1/10W ±100ppm/℃
+										662 cell
+											663 text 100
+										664 cell
+											665 text $0.14600
+										666 cell
+											667 container
+												668 checkbox 1
+									669 row
+										670 cell
+											671 text USB-U2
+										672 cell
+											673 text 1
+										674 cell
+											675 text USBLC6-2SC6
+										676 cell
+											677 text ST
+										678 cell
+											679 container
+												680 text USBLC6-2SC6 ESD Suppressor / TVS Diodes Unidirectional 5.25V 5A - SOT23-6L
+										681 cell
+											682 text 6
+										683 cell
+											684 text $0.99648
+										685 cell
+											686 container
+												687 checkbox 1
+							688 text Rev 0 PCBA does not accept customer-supplied parts. Matched parts are purchased by default; unmatched parts remain unpopulated. You may also search and select alternatives for purchase.
+							689 button Next 
+							690 definition list
+								691 container Services
+									692 text Services
+								693 container
+									694 link Standard PCB Quote, Value: nextpcb.com/pcb-quote
+									695 link Standard PCB Capabilities, Value: nextpcb.com/pcb-capabilities
+									696 link Advanced PCB Quote, Value: nextpcb.com/advanced-pcb-quote
+									697 link Advanced PCB Capabilities, Value: nextpcb.com/advanced-pcb-manufacturing-capabilities
+									698 link PCB Assembly Quote, Value: nextpcb.com/pcb-assembly-quote
+									699 link PCB Assembly Capabilities, Value: nextpcb.com/pcb-assembly-capabilities
+									700 link PCB Stencil Quote, Value: nextpcb.com/pcb-stencil-quote
+							701 definition list
+								702 container Tools & Resources
+									703 text Tools & Resources
+								704 container
+									705 link HQDFM - DFM Tool, Value: nextpcb.com/dfm
+									706 link Online Gerber Viewer, Value: nextpcb.com/free-online-gerber-viewer.html
+									707 link PCB Impedance Calculator, Value: nextpcb.com/pcb-impedance-calculator
+									708 link PCB Stackups & Impedance, Value: nextpcb.com/impedance-control-stackups
+									709 link KiCad Resource Hub, Value: nextpcb.com/kicad-hub
+									710 link KiCad Download, Value: nextpcb.com/kicad-download
+									711 link PCB Glossary, Value: nextpcb.com/pcb-glossary
+									712 link Blog, Value: nextpcb.com/blog/
+									713 link NextPCB Accelerator Program, Value: nextpcb.com/free-pcba-prototypes-nextpcb-accelerator
+							714 definition list
+								715 container About NextPCB
+									716 link About NextPCB, Value: nextpcb.com/about-nextpcb
+								717 container
+									718 link About Us, Value: nextpcb.com/about-nextpcb
+									719 link Why Us, Value: nextpcb.com/why-us
+									720 link Payment Methods, Value: nextpcb.com/payment
+									721 link Shipping Methods, Value: nextpcb.com/shipment
+									722 link Certificate, Value: nextpcb.com/certificate
+								723 container Distributor
+									724 text Distributor
+								725 link Utsource, Value: utsource.net/
+							726 definition list
+								727 container Support
+									728 text Support
+								729 container
+									730 link Help Center, Value: nextpcb.com/helpcenter
+									731 link Terms of Service, Value: nextpcb.com/terms-of-service
+									732 link Privacy Policy, Value: nextpcb.com/privacy-policy
+									733 link Return Policy, Value: nextpcb.com/return-policy
+							734 definition list
+								735 container Payment Methods
+									736 text Payment Methods
+								737 Unlabeled image To get missing image descriptions, open the context menu.
+							738 definition list
+								739 container Shipping Methods
+									740 text Shipping Methods
+								741 Unlabeled image /foot-flagimg2.png
+							742 definition list
+								743 container Certificate
+									744 text Certificate
+								745 link nextpcb.com/certificate
+							746 definition list
+								747 container Social Media
+									748 text Social Media
+								749 container
+									750 link NEXTPCB Official youtube, Value: bit.ly/2Lfhqq9
+									751 link NEXTPCB Official Facebook, Value: bit.ly/2ZgGZAR
+									752 link NEXTPCB Official Twitter, Value: twitter.com/HQ_NextPCB
+									753 link NEXTPCB Official Instagram, Value: bit.ly/2ZegCeO
+									754 link NEXTPCB Official Linkedin, Value: linkedin.com/company/nextpcb
+									755 link NEXTPCB Official Tiktok, Value: tiktok.com/@nextpcbofficial
+									756 link NEXTPCB Official Bksy, Value: bsky.app/profile/nextpcb.bsky.social
+							757 content list
+								758 container
+									759 link nextpcb.com/
+									760 link nextpcb.com/dfm.html
+									761 link hqonline.com/
+							762 text ©2026 NEXTPCB All Rights Reserved
+			763 tab group
+				764 container
+					765 button Collapse Tabs (⇧⌘L)
+					766 pop up button Tab groups
+					767 pop up button Tab search
+				768 container
+					769 scroll area
+					770 scroll area
+						771 container
+							772 tab (settable, boolean) New Tab - Memory usage - 66.9 MB, Value: off
+							773 tab (selected, settable, boolean) Rev0 PCBA Prototype | No Touch PCB Manufacture and Assembly Service - Memory usage - 151 MB, Value: on
+								774 button Close
+					775 button New tab
+				776 slider Vertical Tab Strip Resize Handle (Draggable), Secondary Actions: Decrement, Increment
+		777 container Restore pages?
+			778 container
+				779 heading Restore pages?
+				780 button Close
+				781 container
+					782 text Chrome didn't shut down correctly.
+					783 checkbox Help make Google Chrome better by sending crash reports and usage statistics to Google, Value: 0
+						784 link usage statistics
+				785 container
+					786 button Restore
+	787 menu button Window sharing
+788 menu bar
+	789 Chrome
+	790 File
+	791 Edit
+	792 View
+	793 History
+	794 Bookmarks
+	795 Profiles
+	796 Tab
+	797 Window
+	798 Help
+
+The focused UI element is 18 HTML content Rev0 PCBA Prototype | No Touch PCB Manufacture and Assembly Service, URL: nextpcb.com/rev0-pcba

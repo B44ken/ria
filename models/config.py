@@ -144,8 +144,12 @@ class config:
         battery_y = -6.0
         battery_angle = 80.0
         pcb_angle = 0.0
+        pcb_offset = (0.0, -2.5)
         battery_clearance = 0.4
         usb_opening = (12.0, 7.0)
         balance_opening = (16.0, 7.0) # xhp-5: 14.8 x 5.7 mm, plus clearance
         balance_x = 0.0
         balance_z = 35.0
+        wire_exit_y = -24.5
+        wire_exit_z = 4.8 # above the inside of the bottom
+        wire_exit_size = (8.0, 5.4)

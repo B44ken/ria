@@ -1,0 +1,12 @@
+test_current_source (test_belt.BeltTests.test_current_source) ... ok
+test_equal_pulleys (test_belt.BeltTests.test_equal_pulleys) ... ok
+test_invalid_geometry (test_belt.BeltTests.test_invalid_geometry) ... ok
+test_inverse (test_belt.BeltTests.test_inverse) ... ok
+test_scale_invariant (test_belt.BeltTests.test_scale_invariant) ... ok
+test_sdp_phi_form_matches (test_belt.BeltTests.test_sdp_phi_form_matches) ... ok
+test_swapping_pulleys (test_belt.BeltTests.test_swapping_pulleys) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

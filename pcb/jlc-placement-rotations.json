@@ -1,0 +1,66 @@
+{
+  "USB-U2": {
+    "lcsc": "C6357008",
+    "rotation_offset_deg": 180,
+    "basis": "Nexperia PESD5V0C2UMYL supplier footprint has signal1=(+0.35,+0.175), signal2=(+0.35,-0.175), ground3=(-0.35,0) mm in Y-down coordinates. The generated KiCad footprint uses the opposite orientation. Add180degrees to native placement for JLC; at native90degrees, supplier placement is-90degrees."
+  },
+  "MPOWER-U2": {
+    "lcsc": "C2876175",
+    "rotation_offset_deg": 0,
+    "basis": "Supplier WSON-6 zero and official KiCad WSON-6_1.5x1.5mm_P0.5mm zero both place pin1 at upper left,2left center,3left bottom,4right bottom,5right center,6right top. All six land centers agree within0.061mm at0degrees; the difference is land extension/row spacing. TI DSE pin table independently checked."
+  },
+  "MOTOR1-U1": {
+    "lcsc": "C701783",
+    "rotation_offset_deg": -90,
+    "basis": "DRV8323HRTAR supplier zero pin1=(-2.25,+2.95) mm; native TI RTA0040B pin1=(-2.9,-2.25) mm in Y-down coordinates. Supplier -90 degrees matches all40 numbered lead centers within0.05mm; the difference is the recommended land extension. Native EP4.15mm follows TI drawing4219112/A, not supplier EP4.5mm."
+  },
+  "MOTOR2-U1": {
+    "lcsc": "C701783",
+    "rotation_offset_deg": -90,
+    "basis": "DRV8323HRTAR supplier zero pin1=(-2.25,+2.95) mm; native TI RTA0040B pin1=(-2.9,-2.25) mm in Y-down coordinates. Supplier -90 degrees matches all40 numbered lead centers within0.05mm; the difference is the recommended land extension. Native EP4.15mm follows TI drawing4219112/A, not supplier EP4.5mm."
+  },
+  "MOTOR3-U1": {
+    "lcsc": "C701783",
+    "rotation_offset_deg": -90,
+    "basis": "DRV8323HRTAR supplier zero pin1=(-2.25,+2.95) mm; native TI RTA0040B pin1=(-2.9,-2.25) mm in Y-down coordinates. Supplier -90 degrees matches all40 numbered lead centers within0.05mm; the difference is the recommended land extension. Native EP4.15mm follows TI drawing4219112/A, not supplier EP4.5mm."
+  },
+  "MOTOR4-U1": {
+    "lcsc": "C701783",
+    "rotation_offset_deg": -90,
+    "basis": "DRV8323HRTAR supplier zero pin1=(-2.25,+2.95) mm; native TI RTA0040B pin1=(-2.9,-2.25) mm in Y-down coordinates. Supplier -90 degrees matches all40 numbered lead centers within0.05mm; the difference is the recommended land extension. Native EP4.15mm follows TI drawing4219112/A, not supplier EP4.5mm."
+  },
+  "MPOWER-U1": {
+    "lcsc": "C22468156",
+    "rotation_offset_deg": -90,
+    "basis": "MX74700T supplier zero has pin1=(-0.95,+1.149) in Y-down coordinates. Native SOT23-6 pin1=(-1.1375,-0.95). Supplier -90 degrees matches all six numbered pad centers within0.012mm; the difference is land extension. Verified against manufacturer V12 pin assignment."
+  },
+  "ESP-U1": {
+    "lcsc": "C49164655",
+    "rotation_offset_deg": 0,
+    "supplier_origin_offset_in_native_axes_mm": [
+      0,
+      -0.125
+    ],
+    "basis": "DOITESPS3-32-N4 supplier zero has peripheral pin1=(-8.8,-8.905),14=(-8.8,7.605),15=(-6.985,8.905). Native WROOM pad1=(-8.75,-9.03),14=(-8.75,7.48),15=(-6.985,8.73). Matching all nine center ground paste apertures and the manufacturer bottom/body datum requires supplier origin0.125mm upward at native0degrees. After that translation, all49 supplier recommended lands are contained in native copper, all9 center paste apertures align exactly. Zero rotation offset; the residual0.05mm outer-lead land-center differences are land extension."
+  },
+  "IMU-U1": {
+    "lcsc": "C54308212",
+    "rotation_offset_deg": 0,
+    "basis": "Tokmas manufacturer package pin diagram and supplier footprint pin1=(-.75,+1.392),5=(+1.142,+.5),8=(+.75,-1.392) align directly with native pin1bottom-left,5right-bottom,8top-right at native0deg. All14 supplier lands fit retained larger native lands; no origin translation. Supplier reference cites BoschBMG250,so primary Tokmas package drawing independently reviewed."
+  },
+  "BMS-Q1": {
+    "lcsc": "C5443669",
+    "rotation_offset_deg": -90,
+    "basis": "Supplier zero S1=(-1.905,+2.835),G4=(+1.905,+2.835),D9=(0,-0.695). KiCad -90deg maps to native left-side S1/G4 and right-side drain; body origin centered, no origin translation. Primary APG024N04G top/bottom package drawing independently matches physical S1/S2/S3/G4,D5-9. Supplier reference cites a different part, so only datum corroboration is used."
+  },
+  "BMS-Q2": {
+    "lcsc": "C5443669",
+    "rotation_offset_deg": -90,
+    "basis": "Supplier zero S1=(-1.905,+2.835),G4=(+1.905,+2.835),D9=(0,-0.695). KiCad -90deg maps to native left-side S1/G4 and right-side drain; body origin centered, no origin translation. Primary APG024N04G top/bottom package drawing independently matches physical S1/S2/S3/G4,D5-9. Supplier reference cites a different part, so only datum corroboration is used."
+  },
+  "MPOWER-Q1": {
+    "lcsc": "C5443669",
+    "rotation_offset_deg": -90,
+    "basis": "Supplier zero S1=(-1.905,+2.835),G4=(+1.905,+2.835),D9=(0,-0.695). KiCad -90deg maps to native left-side S1/G4 and right-side drain; body origin centered, no origin translation. Primary APG024N04G top/bottom package drawing independently matches physical S1/S2/S3/G4,D5-9. Supplier reference cites a different part, so only datum corroboration is used."
+  }
+}

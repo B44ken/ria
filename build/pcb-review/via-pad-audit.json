@@ -1,0 +1,6 @@
+{
+  "violations": [],
+  "minimum_checked_hole_to_smd_copper_mm": 0.05,
+  "via_count": 271,
+  "board_sha256": "ed06f5d2be957c62786474b2b7b53ac2ba165d40301d53c92b283ed37f1cd2e0"
+}

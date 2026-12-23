@@ -1,0 +1,25 @@
+{
+  "status": "electrical_checks_and_exports_passed",
+  "manufacturing_ready": true,
+  "erc_violations": 0,
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "netlist_matches_intended_conversion": true,
+  "mechanical_tests_passed": 8,
+  "motor_bullet_pitch_mm": 6,
+  "motor_bullet_drill_mm": 3.6,
+  "motor_bullet_land_mm": 5,
+  "gerbers_current": true,
+  "rev0_quote_verified": false,
+  "unique_mpns": 30,
+  "assembly_placements": 97,
+  "source_sha256": {
+    "ria.kicad_pcb": "7296615b7b6bbf18516c52d2a422eb7e12e5a388a94b48b213c3223300133337",
+    "ria.kicad_sch": "1445f1dc060320aaf811d3db30e459575d2905db828de40102118ee783c60647",
+    "ria.kicad_pro": "2ddf0c15254ee80b3a1930f1c22bb85f8b3b9850fcb5499e26f1785eef1df785"
+  },
+  "gerbers_sha256": "d477386848537e9395c2ddd7d9d4d8dd6d8c77990707af0e6225589e078039a7",
+  "physical_motor_operation_verified": false,
+  "last_completed_milestone": "All four integrated current-sensing drivers routed; electrical and mechanical checks passed; fabrication and assembly files regenerated. NextPCB DFM passed; final part matching and quote pending."
+}

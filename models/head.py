@@ -56,7 +56,10 @@ def head_ports():
         .edges('|Y').fillet(.8).translate((usb_x, -h.depth/2, floor_z+e.pcb_z+pcb.thickness+1.6))
     balance = cq.Workplane('XY').box(e.balance_opening[0], 2*config.wall+4, e.balance_opening[1]) \
         .edges('|Y').fillet(.8).translate((e.balance_x, h.depth/2, floor_z+e.balance_z))
-    return usb.union(balance)
+    cables = cq.Workplane('XY').pushPoints([(-h.width/2, -e.wire_exit_y),
+                                            (h.width/2, e.wire_exit_y)]) \
+        .box(8, *e.wire_exit_size).translate((0, 0, floor_z+e.wire_exit_z))
+    return usb.union(balance).union(cables)
 
 
 def head_top():
@@ -104,7 +107,8 @@ def head_top():
 
 def pcb_xy(point):
     a = np.radians(_e.pcb_angle)
-    return (point[0]*np.cos(a)-point[1]*np.sin(a), point[0]*np.sin(a)+point[1]*np.cos(a))
+    return (point[0]*np.cos(a)-point[1]*np.sin(a) + _e.pcb_offset[0],
+            point[0]*np.sin(a)+point[1]*np.cos(a) + _e.pcb_offset[1])
 
 
 def bullet_points():
@@ -117,19 +121,6 @@ def head_bottom():
     h, e = config.head, config.electronics
     plate = cq.Workplane('XY').box(h.width, h.depth, e.plate_t, centered=(True, True, False)) \
         .edges('|Z').fillet(h.corner_r)
-    # build guides in pcb coordinates, then turn them with the board.
-    w = (pcb.outline.bounds[2] - pcb.outline.bounds[0])/2
-    d = (pcb.outline.bounds[3] - pcb.outline.bounds[1])/2
-    for side in (-1, 1):
-        rail = cq.Workplane('XY').box(3.2, 2*d + 1.6 - 15, e.pcb_z + pcb.thickness + 2,
-                                     centered=(True, True, False)).translate((side*(w + 1), -7.5, e.plate_t))
-        slot = cq.Workplane('XY').box(2*w + 2*e.pcb_clearance, 2*d + 4,
-                                     pcb.thickness + .4, centered=(True, True, False)) \
-            .translate((0, 0, e.plate_t + e.pcb_z))
-        plate = plate.union(rail.cut(slot).rotate((0, 0, 0), Z, e.pcb_angle))
-        stop = cq.Workplane('XY').box(3.2, .6, e.pcb_z + pcb.thickness,
-                                     centered=(True, True, False)).translate((side*(w-1), -d-.6, e.plate_t))
-        plate = plate.union(stop.rotate((0, 0, 0), Z, e.pcb_angle))
     # each blind pocket starts exactly at the pcb underside, leaving the floor intact.
     for x, y in bullet_points():
         boss = cq.Workplane('XY').center(x, y).circle(e.bullet_d/2 + 1.6).extrude(e.pcb_z)
@@ -146,14 +137,17 @@ def head_bottom():
             .circle(e.spacer_pilot_d/2).extrude(-side*6)
         post = post.union(lug.intersect(head_cavity(e.shelf_z))).cut(pilot).cut(side_hole)
         plate = plate.union(post.translate((0, 0, e.plate_t)))
-    # an m3 x 8 pan-head screw clamps the bare pcb edge after insertion.
-    stop = cq.Workplane('XY').center(26.8, 20).circle(3).extrude(e.pcb_z)
-    plate = plate.union(stop.translate((0, 0, e.plate_t)))
-    pilot = cq.Workplane('XY', origin=(26.8, 20, e.plate_t + e.pcb_z)) \
-        .circle(e.spacer_pilot_d/2).extrude(-7)
-    relief = cq.Workplane('XY', origin=(26.8, 20, e.plate_t+e.pcb_z+pcb.thickness)) \
-        .circle(3).extrude(4)
-    plate = plate.cut(pilot).cut(relief)
+    # Lower the PCB onto these supports, then fasten with M3 x 8 pan-head screws.
+    mounts = [pcb_xy(pcb.position(f)) for ref, f in pcb.footprints.items()
+              if ref.startswith('MOUNT-H')]
+    for x, y in mounts:
+        boss = cq.Workplane('XY').center(x, y).circle(3).extrude(e.pcb_z)
+        plate = plate.union(boss.translate((0, 0, e.plate_t)))
+        pilot = cq.Workplane('XY', origin=(x, y, e.plate_t + e.pcb_z)) \
+            .circle(e.spacer_pilot_d/2).extrude(-7)
+        relief = cq.Workplane('XY', origin=(x, y, e.plate_t + e.pcb_z + pcb.thickness)) \
+            .circle(3).extrude(4)
+        plate = plate.cut(pilot).cut(relief)
     wires = cq.Workplane('XY').pushPoints([(-31, 0), (31, 0)]).rect(6, 18).extrude(e.plate_t) \
         .edges('|Z').fillet(1.5)
     plate = plate.cut(wires)
@@ -167,8 +161,8 @@ def battery_tray():
     tray = cq.Workplane('XY').box(h.width-2*inset, h.depth-2*inset, e.plate_t,
                                  centered=(True, True, False)).edges('|Z').fillet(h.corner_r-inset)
     # clear the xt60 column without removing a cradle mounting hole.
-    opening = cq.Workplane('XY').box(18, 12, 10).translate((-16.6, 27.975, 0))
-    tray = tray.cut(opening)
+    xt60 = pcb_xy(pcb.position(pcb.footprints['POWER-J1']))
+    opening = cq.Workplane('XY').box(18, 12, 20).translate((*xt60, 0))
     guides = cq.Workplane('XY')
     for side in (-1, 1):
         guide = cq.Workplane('XY').box(1.6, 54, 5, centered=(True, True, False)) \
@@ -177,7 +171,7 @@ def battery_tray():
             .translate((side*9, side*(e.battery_size[1]/2+e.battery_clearance+.6), e.plate_t))
         guides = guides.union(guide).union(end)
     guides = guides.rotate((0, 0, 0), Z, e.battery_angle).translate((e.battery_x, e.battery_y, 0))
-    tray = tray.union(guides)
+    tray = tray.union(guides).cut(opening)  # after the guides: a rail may pass under the xt60
     pivot_x = h.width/2+config.gears.thickness-h.pivot_length-.2+2.5
     pivots = cq.Workplane('XY').pushPoints([(-pivot_x, 0), (pivot_x, 0)]).rect(5, 12).extrude(e.plate_t)
     tray = tray.cut(pivots)
@@ -191,10 +185,10 @@ def head():
     asm.add(head_top(), name='head_top', color=cq.Color('white'), loc=cq.Location(cq.Vector(0, 0, config.wall/2)))
     asm.add(head_bottom(), name='head_bottom', color=cq.Color('lightgray'), loc=cq.Location(cq.Vector(0, 0, floor_z-e.plate_t)))
     asm.add(battery_tray(), name='head_tray', color=cq.Color('lightgray'), loc=cq.Location(cq.Vector(0, 0, floor_z+e.shelf_z)))
-    asm.add(pcb.substrate().rotate((0, 0, 0), Z, e.pcb_angle), name='control_pcb', color=cq.Color('seagreen'), loc=cq.Location(cq.Vector(0, 0, floor_z+e.pcb_z)))
+    asm.add(pcb.substrate().rotate((0, 0, 0), Z, e.pcb_angle), name='control_pcb', color=cq.Color('seagreen'), loc=cq.Location(cq.Vector(*e.pcb_offset, floor_z+e.pcb_z)))
     for name, shape in pcb.connectors().items():
         asm.add(cq.Workplane(obj=shape).rotate((0, 0, 0), Z, e.pcb_angle), name=name.lower().replace('-', '_'), color=cq.Color('goldenrod'),
-                loc=cq.Location(cq.Vector(0, 0, floor_z+e.pcb_z)))
+                loc=cq.Location(cq.Vector(*e.pcb_offset, floor_z+e.pcb_z)))
     for i, color in enumerate(('gray20', 'firebrick')):
         asm.add(battery.lead(i), name=f'battery_lead_{i}', color=cq.Color(color),
                 loc=cq.Location(cq.Vector(0, 0, floor_z)))
