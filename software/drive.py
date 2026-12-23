@@ -1,17 +1,11 @@
-import sys, os, math, random
-sys.path.append(os.getcwd())
-
-from botblocks import GymEnv, Plane, Policy, Keyboard, MujocoEnv
+from botblocks import Plane, Policy, Keyboard, MujocoEnv
 from ria import Ria
 
-robot = Ria()
-keys = Keyboard()
+robot, keys = Ria(), Keyboard()
 
 @robot.loop
 def _(bot, env):
-    speed = (('w' in keys) - ('s' in keys)) / 8
-    turn =  (('a' in keys) - ('d' in keys)) / 8
-    jump = ' ' in keys
-    bot.input(speed, turn, jump)
+    bot.input(('w' in keys) - ('s' in keys), ('a' in keys) - ('d' in keys), ' ' in keys)
 
-MujocoEnv([Plane(), robot, keys]).run(Policy('ria/pi4', robot=robot))
+
+MujocoEnv([Plane(size=8), robot, keys]).run(Policy('~/ria/pi', robot=robot))
