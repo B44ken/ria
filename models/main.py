@@ -17,17 +17,19 @@ def meshes(asm, bought):
             part.obj.val().moved(part.loc).exportStl(path, .1, .3)
             m = trimesh.load_mesh(path)
             m.visual.face_colors = part.color.toTuple()
+            m.export(f'../build/stl/{name}.glb')
             yield name, m, None
     for i, (name, T) in enumerate(bought):
         m = trimesh.load(f'assets/{name}.glb').to_mesh().apply_scale(1000).apply_transform(T)
         m.export(f'../build/stl/{name}_{i}.stl')
+        m.export(f'../build/stl/{name}_{i}.glb')
         yield f'{name}_{i}', m, name.partition('_')[0]
 
 def add_links(part, parent, parent_origin):
     link = part['name'].removesuffix('_r').removesuffix('_l')
     node = f'{parent}/{link}'
     scene.graph.update(frame_from=parent, frame_to=node, translation=origins[link] - parent_origin)
-    nodes = {name: (node, origins[link]) for name in part['meshes']}
+    nodes = {Path(name).stem: (node, origins[link]) for name in part['meshes']}
     for child in part.get('children', []):
         nodes.update(add_links(child, node, origins[link]))
     return nodes
@@ -54,6 +56,7 @@ for name, m, _ in meshes(head.head(), head.meshes):
     scene.add_geometry(m, geom_name=name, node_name=name, parent_node_name='head')
 for name, m, group in meshes(leg, upperleg.meshes):
     m.apply_translation(-leg_nodes['right_leg'][name][1]).export(f'../build/stl/{name}.stl')
+    m.export(f'../build/stl/{name}.glb')
     for side in ('right_leg', 'left_leg'):
         parent, _ = leg_nodes[side][name]
         if group is not None:

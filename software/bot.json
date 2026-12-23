@@ -21,19 +21,19 @@
   "parts": {
     "name": "head",
     "mass": 0.4,
-    "meshes": ["head_top", "head_bottom", "head_tray"],
+    "meshes": ["head_top.glb", "head_bottom.glb", "head_tray.glb"],
     "children": [{
         "name": "upper_leg_r",
         "mass": 0.04,
-        "meshes": ["upper_leg","pinion","sprocket_upper","belt","ring","sun","pulley","magnet_knee","5010_body_0","5010_rotor_1","sg90_body_2"],
+        "meshes": ["upper_leg.glb","pinion.glb","sprocket_upper.glb","belt.glb","ring.glb","sun.glb","pulley.glb","magnet_knee.glb","5010_body_0.glb","5010_rotor_1.glb","sg90_body_2.glb"],
         "children": [{
             "name": "lower_leg_r",
             "mass": 0.04,
-            "meshes": ["lower_leg","gbm2804_3"],
+            "meshes": ["lower_leg.glb","gbm2804_3.glb"],
             "children": [{
                 "name": "wheel_r",
                 "mass": 0.08,
-                "meshes": ["wheel","tire"],
+                "meshes": ["wheel.glb","tire.glb"],
                 "joint": {
                   "damping": 0.0042,
                   "origin": { "pos": [0,-0.1,0.02535] },
@@ -56,15 +56,15 @@
       {
         "name": "upper_leg_l",
         "mass": 0.04,
-        "meshes": ["upper_leg","pinion","sprocket_upper","belt","ring","sun","pulley","magnet_knee","5010_body_0","5010_rotor_1","sg90_body_2"],
+        "meshes": ["upper_leg.glb","pinion.glb","sprocket_upper.glb","belt.glb","ring.glb","sun.glb","pulley.glb","magnet_knee.glb","5010_body_0.glb","5010_rotor_1.glb","sg90_body_2.glb"],
         "children": [{
             "name": "lower_leg_l",
             "mass": 0.04,
-            "meshes": ["lower_leg","gbm2804_3"],
+            "meshes": ["lower_leg.glb","gbm2804_3.glb"],
             "children": [{
                 "name": "wheel_l",
                 "mass": 0.08,
-                "meshes": ["wheel","tire"],
+                "meshes": ["wheel.glb","tire.glb"],
                 "joint": {
                   "damping": 0.0042,
                   "origin": { "pos": [0,-0.1,0.02535] },
