@@ -18,7 +18,7 @@ STEPS = 100_000_000
 DT, TIMESTEP, SECONDS = .01, .002, 10
 FALL, JUMP = (20, 80), (25, 2)            # what a fall costs and a fast launch earns, at first and from halfway on: too careful too early and it never dares to jump
 MASS = dict(head=.284, upper_leg=.141, lower_leg=.031, wheel=.046)    # kg, from the readme: 150 g motors a side, 200 plastic, 150 battery, 70 the rest
-ROTOR = 2.7e-3              # kg m^2, the knee motor's rotor felt through its 10:1 gears. an estimate
+ROTOR = 2e-3                # kg m^2, the knee motor's rotor felt through its 10:1 gears. from the size of the RCTimer 5010's bell, 1.6e-3 to 2.4e-3
 STAND, SQUAT, WHEEL = .16, .085, .0335    # head height above the wheels, and wheel radius, in m
 PARTS = ['neck_l', 'neck_r', 'knee_l', 'knee_r', 'wheel_l', 'wheel_r']
 LIMIT = np.array([1.5708] * 2 + [1.] * 4)
