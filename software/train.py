@@ -17,6 +17,8 @@ SAVE = '~/ria/pi-new'       # rename it to ~/ria/pi once it drives well
 STEPS = 100_000_000
 DT, TIMESTEP, SECONDS = .01, .002, 10
 FALL, JUMP = (20, 80), (25, 2)            # what a fall costs and a fast launch earns, at first and from halfway on: too careful too early and it never dares to jump
+MASS = dict(head=.284, upper_leg=.141, lower_leg=.031, wheel=.046)    # kg, from the readme: 150 g motors a side, 200 plastic, 150 battery, 70 the rest
+ROTOR = 2.7e-3              # kg m^2, the knee motor's rotor felt through its 10:1 gears. an estimate
 STAND, SQUAT, WHEEL = .16, .085, .0335    # head height above the wheels, and wheel radius, in m
 PARTS = ['neck_l', 'neck_r', 'knee_l', 'knee_r', 'wheel_l', 'wheel_r']
 LIMIT = np.array([1.5708] * 2 + [1.] * 4)
@@ -65,12 +67,20 @@ class Rias(VecEnv):
             spec.add_sensor(type=mujoco.mjtSensor.mjSENS_FRAMEPOS, objtype=mujoco.mjtObj.mjOBJ_SITE, objname=site)
         spec.option.timestep = TIMESTEP
         model = spec.compile()
+        r, link = self.rng, lambda name: [model.site(site).bodyid[0] for body, site in mjcf['bodies'].items() if body.rsplit('/', 1)[-1].removesuffix('_l').removesuffix('_r') == name]
+        real = 1 if not varied else r.choice([1, 0, r.random()], p=[.5, .35, .15])    # 0 is the weights in the robot file, which botblocks simulates
+        for name, mass in MASS.items():
+            for body in link(name):
+                scale = (mass / model.body_mass[body]) ** real * (r.uniform(.9, 1.1) if varied else 1)
+                model.body_mass[body] *= scale; model.body_inertia[body] *= scale
+        model.body_ipos[link('upper_leg'), 1:] *= 1 - .64 * real          # the knee motor sits at the hip
+        model.dof_armature[[model.joint(j).dofadr[0] for path, j in mjcf['joints'].items() if path[:-2].endswith('lower_leg')]] = ROTOR * real
         if varied:    # no two robots or floors are the same
-            mass, strength = self.rng.uniform(.85, 1.2), self.rng.uniform(.85, 1.1)
-            model.geom_friction[:, 0] = self.rng.uniform(.4, 1)
-            model.body_mass[1] *= mass; model.body_inertia[1] *= mass
-            model.body_ipos[1, 2] += self.rng.uniform(-.01, .01)    # nobody has measured how high the head's weight sits
-            model.actuator_gear[2:, 0] *= strength; model.actuator_forcerange[:2] *= strength
+            model.geom_friction[:, 0] = r.uniform(.4, 1)
+            model.body_ipos[1, 2] += r.uniform(-.01, .01)                 # nobody has measured how high the head's weight sits
+            model.dof_armature[:] *= r.uniform(.2, 1.3)
+            model.actuator_gear[2:, 0] *= r.uniform(.85, 1.1); model.actuator_forcerange[:2] *= r.uniform(.85, 1.1)
+            model.actuator_biasprm[:2, 2] *= r.uniform(.7, 3.5)            # how much the neck servos damp themselves is not known
         return model
 
     def start(self, i):
